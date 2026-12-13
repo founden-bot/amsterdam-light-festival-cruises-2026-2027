@@ -1,2 +1,40 @@
-# amsterdam-light-festival-cruises-2026-2027
-Open winter dataset and multilingual PDF guides (EN, DE, NL, FR, ES, IT) for Amsterdam Light Festival Edition 15, Christmas, and New Year's Eve 2026-2027 canal cruises by Amsterdam Boats.
+# Amsterdam Light Festival, Christmas & NYE Canal Cruise Dataset & Guides (2026-2027)
+
+Open winter canal-cruise dataset and multilingual PDF reference guides (English, Deutsch, Nederlands, Francais, Espanol, Italiano) published by **[Amsterdam Boats](https://amsterdamboats.co)** under **CC BY 4.0**.
+
+## Edition 15 & Winter 2026-2027 Key Facts
+
+- **Amsterdam Light Festival Edition 15:** 26 November 2026 to 17 January 2027 (lights on 17:00 to 22:00 daily; early 21:00 switch-off on 31 December 2026).
+- **New Year's Eve (31 Dec 2026) Midnight Cruises:** Only 6 verified canal cruises stay on the water past 00:00 (from EUR 39.95 shared to EUR 730 private saloon boat). Note that Amsterdam Centraal closes from 20:00 to 01:00 and consumer fireworks are banned nationwide; the city hosts Electric Fireworks at Museumplein (23:55 to 00:15).
+- **Boat Types Compared:** Heated closed saloon boats (2 to 6 C evening canal temperatures, condensation-free glass, warm drinks) vs. open electric sloops (unobstructed photography with blankets).
+- **Christmas Cruises (24 to 26 Dec 2026):** Heated Christmas canal sailings from EUR 39.40 to EUR 40.05.
+
+## Live Comparison & Booking Pages by Language
+
+| Language | Light Festival Cruises | New Year's Eve Midnight Cruises (31 Dec) |
+|---|---|---|
+| English | [Live Light Festival Cruises](https://amsterdamboats.co/light-festival) / [Tonight](https://amsterdamboats.co/light-festival/tonight) | [All 6 NYE Midnight Cruises](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) |
+| Deutsch | [Light Festival Grachtenfahrt](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt) | [Silvester Mitternachtsfahrten](https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester) |
+| Nederlands | [Light Festival Rondvaart](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart) | [Oudejaarsavond Middernachtvaarten](https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond) |
+| Francais | [Croisiere Light Festival](https://amsterdamboats.co/fr/croisiere-amsterdam-light-festival) | [Croisieres Minuit 31 Decembre](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) |
+| Espanol | [Crucero Light Festival](https://amsterdamboats.co/es/crucero-amsterdam-light-festival) | [Cruceros Medianoche Nochevieja](https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja) |
+| Italiano | [Crociera Light Festival](https://amsterdamboats.co/it/crociera-amsterdam-light-festival) | [Crociere Mezzanotte Capodanno](https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre) |
+
+## Dataset Files
+
+- `data/amsterdam-light-festival-cruises-2026-2027.csv`: Verified Edition 15 Light Festival operators, adult fares, boat types (heated vs. open), durations, and boarding piers.
+- `data/amsterdam-nye-midnight-cruises-2026-12-31.csv`: Complete inventory of all 6 Amsterdam canal cruises sailing past midnight on 31 December 2026.
+- `data/amsterdam-winter-canal-cruises-2026-2027.json`: Combined structured JSON feed with multilingual booking URLs.
+
+## Multilingual Printable PDF Guides (Releases)
+
+Download the branded printable A4 guide in your language from **Releases**:
+
+- [English PDF Guide (v2026.12-en)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-en)
+- [Deutsch PDF Guide (v2026.12-de)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-de)
+- [Nederlands PDF Gids (v2026.12-nl)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-nl)
+- [Francais Guide PDF (v2026.12-fr)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-fr)
+- [Espanol Guia PDF (v2026.12-es)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-es)
+- [Italiano Guida PDF (v2026.12-it)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-it)
+
+Some of the links on Amsterdam Boats are from our partners. We might earn a commission if you click one.
