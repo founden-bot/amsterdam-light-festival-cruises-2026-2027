@@ -1,0 +1,62 @@
+{
+  "title": "Amsterdam High-Ticket Private Charters, NYE Dinner Cruises & Museum/City-Pass Bundles (2026-2027)",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-14",
+  "source": "https://amsterdamboats.co",
+  "highlights": {
+    "private_light_festival_boats_eur": {
+      "min": 310,
+      "max": 640,
+      "corporate_100_to_600": "De Eivissa from EUR 80-150 p.p."
+    },
+    "holiday_private_charters_dec24_jan1_eur": {
+      "rederij_paping_1h": 202,
+      "amsterdam_boat_experience_open_bar_15pax": 390,
+      "boat_amsterdam_saloon_12pax": "375-570",
+      "boat_boys_nye_midnight_2200_0030_12pax": 730
+    },
+    "nye_midnight_shared_eur": {
+      "voyage_2300_0100": 39.95,
+      "candle_light_snacks": 54.95,
+      "candle_light_drinks": 64.95
+    },
+    "i_amsterdam_city_card_eur": {
+      "24h": 67,
+      "48h": 94,
+      "72h": 115,
+      "96h": 130,
+      "120h": 140,
+      "included_cruise_cutoff": "18:00"
+    },
+    "museum_cruise_combos_eur": {
+      "rijksmuseum": 38.5,
+      "van_gogh": 39.5,
+      "this_is_holland": 36
+    }
+  },
+  "pages": [
+    "https://amsterdamboats.co/de/privatboot-mieten-weihnachten-silvester-amsterdam",
+    "https://amsterdamboats.co/nl/priveboot-huren-kerst-oud-en-nieuw-amsterdam",
+    "https://amsterdamboats.co/fr/bateau-prive-noel-nouvel-an-amsterdam",
+    "https://amsterdamboats.co/es/barco-privado-navidad-nochevieja-amsterdam",
+    "https://amsterdamboats.co/it/barca-privata-natale-capodanno-amsterdam",
+    "https://amsterdamboats.co/de/silvester-dinner-cruise-amsterdam",
+    "https://amsterdamboats.co/nl/oud-en-nieuw-diner-rondvaart-amsterdam",
+    "https://amsterdamboats.co/fr/croisiere-diner-nouvel-an-amsterdam",
+    "https://amsterdamboats.co/es/crucero-cena-nochevieja-amsterdam",
+    "https://amsterdamboats.co/it/crociera-cenone-capodanno-amsterdam",
+    "https://amsterdamboats.co/nl/rondvaart-amsterdam-korting-aanbiedingen",
+    "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles",
+    "https://amsterdamboats.co/de/amsterdam-museum-city-pass-grachtenfahrt-pakete",
+    "https://amsterdamboats.co/nl/amsterdam-museum-city-card-rondvaart-pakketten",
+    "https://amsterdamboats.co/fr/amsterdam-musees-city-pass-croisiere-forfaits",
+    "https://amsterdamboats.co/es/amsterdam-museos-city-pass-crucero-packs",
+    "https://amsterdamboats.co/it/amsterdam-musei-city-pass-crociera-pacchetti",
+    "https://amsterdamboats.co/de/i-amsterdam-city-card-grachtenfahrt",
+    "https://amsterdamboats.co/nl/i-amsterdam-city-card-rondvaart",
+    "https://amsterdamboats.co/fr/i-amsterdam-city-card-croisiere",
+    "https://amsterdamboats.co/es/i-amsterdam-city-card-crucero-canales",
+    "https://amsterdamboats.co/it/i-amsterdam-city-card-crociera-canali",
+    "https://amsterdamboats.co/es/heineken-experience-crucero-amsterdam-entrada-combinada"
+  ]
+}
