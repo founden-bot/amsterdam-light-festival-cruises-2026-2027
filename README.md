@@ -38,3 +38,13 @@ Download the branded printable A4 guide in your language from **Releases**:
 - [Italiano Guida PDF (v2026.12-it)](https://github.com/founden-bot/amsterdam-light-festival-cruises-2026-2027/releases/tag/v2026.12-it)
 
 Some of the links on Amsterdam Boats are from our partners. We might earn a commission if you click one.
+
+## December 14, 2026 Update: Christmas, NYE Dinner, Same-Day & Private Boat Charters
+
+- [Christmas, NYE & Private Boat Charter HTML Audit (GitHub Pages)](https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/christmas-nye-private-charters.html)
+- [Machine-Readable Holiday Private Charter & EU Wave-2 JSON](data/christmas-nye-private-charters-2026-2027.json)
+- [Private Amsterdam Light Festival Boat Charters (EN/NL/DE/FR/ES/IT)](https://amsterdamboats.co/light-festival/private-boats)
+- [Private Boat Charters for Christmas & NYE (Dec 24 - Jan 1)](https://amsterdamboats.co/private-boat-charter-christmas-new-years-eve-amsterdam)
+- [Christmas Eve & Christmas Day Dinner Canal Cruises](https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam)
+- [New Year's Eve Dinner & Midnight Canal Cruises (31 Dec)](https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam)
+- [Same-Day & Last-Minute Canal Cruises Tonight](https://amsterdamboats.co/same-day-last-minute-canal-cruise-amsterdam)
