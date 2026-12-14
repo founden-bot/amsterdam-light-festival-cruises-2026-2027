@@ -1,0 +1,182 @@
+{
+  "dataset": "Amsterdam Christmas, New Year's Eve Dinner, Same-Evening & Private Boat Charter Reference (2026-2027)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated": "2026-12-14",
+  "source": "https://amsterdamboats.co",
+  "shortlists": {
+    "private_light_festival": {
+      "en": "https://amsterdamboats.co/light-festival/private-boats",
+      "nl": "https://amsterdamboats.co/nl/amsterdam-light-festival-prive-boot-huren",
+      "de": "https://amsterdamboats.co/de/amsterdam-light-festival-privatboot-mieten",
+      "fr": "https://amsterdamboats.co/fr/amsterdam-light-festival-bateau-prive",
+      "es": "https://amsterdamboats.co/es/amsterdam-light-festival-barco-privado",
+      "it": "https://amsterdamboats.co/it/amsterdam-light-festival-barca-privata"
+    },
+    "christmas_nye_private_charters": "https://amsterdamboats.co/private-boat-charter-christmas-new-years-eve-amsterdam",
+    "christmas_dinner_cruises": "https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam",
+    "nye_dinner_and_midnight": "https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam",
+    "same_day_last_minute": "https://amsterdamboats.co/same-day-last-minute-canal-cruise-amsterdam"
+  },
+  "private_holiday_charters": [
+    {
+      "operator": "Off~Course Amsterdam",
+      "max_guests": 8,
+      "minutes": 90,
+      "boat": "heated",
+      "from_eur": 310,
+      "light_festival": true
+    },
+    {
+      "operator": "Rederij Paping",
+      "max_guests": 10,
+      "minutes": 60,
+      "boat": "roofed_heated",
+      "from_eur": 202,
+      "open_days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2027-01-01"
+      ],
+      "rating": "4.9 (323 reviews)"
+    },
+    {
+      "operator": "Rederij Paping Light Festival",
+      "max_guests": 10,
+      "minutes": 90,
+      "boat": "roofed_heated",
+      "from_eur": 338,
+      "light_festival": true
+    },
+    {
+      "operator": "Boat Amsterdam",
+      "max_guests": 12,
+      "minutes": 90,
+      "boat": "heated_saloon",
+      "from_eur": 375,
+      "to_eur": 570,
+      "open_days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31"
+      ],
+      "light_festival": true
+    },
+    {
+      "operator": "Amsterdam Boat Experience",
+      "max_guests": 15,
+      "minutes": 90,
+      "boat": "roofed_open_bar",
+      "flat_eur": 390,
+      "open_days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01"
+      ]
+    },
+    {
+      "operator": "Boat Boys (1912 Historic Saloon)",
+      "max_guests": 12,
+      "minutes": 150,
+      "boat": "heated_saloon",
+      "flat_eur": 730,
+      "nye_midnight": "22:00-00:30",
+      "open_days": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01"
+      ]
+    },
+    {
+      "operator": "Boat Tours Flamingo",
+      "max_guests": 11,
+      "minutes": 90,
+      "boat": "luxury_saloon",
+      "from_eur": 500,
+      "light_festival": true
+    },
+    {
+      "operator": "Amsterdam Boat Adventures",
+      "max_guests": 12,
+      "minutes": 90,
+      "boat": "private_skippered",
+      "light_festival": true,
+      "boxing_day_open": true
+    },
+    {
+      "operator": "Eivissa Events (De Eivissa)",
+      "min_guests": 100,
+      "max_guests": 600,
+      "boat": "65m_event_ship",
+      "from_eur_pp": 80
+    }
+  ],
+  "nye_midnight_shared": [
+    {
+      "operator": "Voyage Amsterdam",
+      "window": "23:00-01:00",
+      "from_eur": 39.95,
+      "includes": "Dutch snacks",
+      "reviews": 1527
+    },
+    {
+      "operator": "Voyage Amsterdam Candle Light",
+      "window": "23:00-01:00",
+      "from_eur": 54.95,
+      "drinks_eur": 64.95
+    },
+    {
+      "operator": "Rederij Aemstelland",
+      "window": "23:00-01:00",
+      "from_eur": 54.95,
+      "drinks_eur": 64.95
+    }
+  ],
+  "eu_operator_guides_wave2": {
+    "de": [
+      "https://amsterdamboats.co/de/voyage-amsterdam-light-festival-silvester-tickets",
+      "https://amsterdamboats.co/de/boat-amsterdam-light-festival-silvester-tickets",
+      "https://amsterdamboats.co/de/pure-boats-amsterdam-light-festival-tickets-rabatt",
+      "https://amsterdamboats.co/de/amsterdam-circle-line-light-festival-tickets-rabatt",
+      "https://amsterdamboats.co/de/flagship-vs-kinboat-light-festival-amsterdam-vergleich",
+      "https://amsterdamboats.co/de/blue-boat-vs-stromma-grachtenfahrt-amsterdam-vergleich"
+    ],
+    "nl": [
+      "https://amsterdamboats.co/nl/voyage-amsterdam-light-festival-oud-en-nieuw-tickets",
+      "https://amsterdamboats.co/nl/boat-amsterdam-light-festival-oud-en-nieuw-tickets",
+      "https://amsterdamboats.co/nl/pure-boats-amsterdam-light-festival-tickets-korting",
+      "https://amsterdamboats.co/nl/amsterdam-circle-line-light-festival-tickets-korting",
+      "https://amsterdamboats.co/nl/flagship-vs-kinboat-light-festival-amsterdam-vergelijken",
+      "https://amsterdamboats.co/nl/blue-boat-vs-stromma-rondvaart-amsterdam-vergelijken"
+    ],
+    "fr": [
+      "https://amsterdamboats.co/fr/voyage-amsterdam-light-festival-nouvel-an-billets",
+      "https://amsterdamboats.co/fr/boat-amsterdam-light-festival-nouvel-an-billets",
+      "https://amsterdamboats.co/fr/pure-boats-amsterdam-light-festival-billets-promo",
+      "https://amsterdamboats.co/fr/amsterdam-circle-line-light-festival-billets-promo",
+      "https://amsterdamboats.co/fr/flagship-vs-kinboat-light-festival-amsterdam-comparatif",
+      "https://amsterdamboats.co/fr/blue-boat-vs-stromma-croisiere-amsterdam-comparatif"
+    ],
+    "es": [
+      "https://amsterdamboats.co/es/voyage-amsterdam-light-festival-nochevieja-entradas",
+      "https://amsterdamboats.co/es/boat-amsterdam-light-festival-nochevieja-entradas",
+      "https://amsterdamboats.co/es/pure-boats-amsterdam-light-festival-entradas-ofertas",
+      "https://amsterdamboats.co/es/amsterdam-circle-line-light-festival-entradas-ofertas",
+      "https://amsterdamboats.co/es/flagship-vs-kinboat-light-festival-amsterdam-comparativa",
+      "https://amsterdamboats.co/es/blue-boat-vs-stromma-crucero-amsterdam-comparativa"
+    ],
+    "it": [
+      "https://amsterdamboats.co/it/voyage-amsterdam-light-festival-capodanno-biglietti",
+      "https://amsterdamboats.co/it/boat-amsterdam-light-festival-capodanno-biglietti",
+      "https://amsterdamboats.co/it/pure-boats-amsterdam-light-festival-biglietti-offerte",
+      "https://amsterdamboats.co/it/amsterdam-circle-line-light-festival-biglietti-offerte",
+      "https://amsterdamboats.co/it/flagship-vs-kinboat-light-festival-amsterdam-confronto",
+      "https://amsterdamboats.co/it/blue-boat-vs-stromma-crociera-amsterdam-confronto"
+    ]
+  }
+}
