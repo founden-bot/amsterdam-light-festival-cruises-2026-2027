@@ -16,9 +16,9 @@ Open winter canal-cruise dataset and multilingual PDF reference guides (English,
 | English | [Live Light Festival Cruises](https://amsterdamboats.co/light-festival) / [Tonight](https://amsterdamboats.co/light-festival/tonight) | [All 6 NYE Midnight Cruises](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) |
 | Deutsch | [Light Festival Grachtenfahrt](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt) | [Silvester Mitternachtsfahrten](https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester) |
 | Nederlands | [Light Festival Rondvaart](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart) | [Oudejaarsavond Middernachtvaarten](https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond) |
-| Francais | [Croisiere Light Festival](https://amsterdamboats.co/fr/croisiere-amsterdam-light-festival) | [Croisieres Minuit 31 Decembre](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) |
-| Espanol | [Crucero Light Festival](https://amsterdamboats.co/es/crucero-amsterdam-light-festival) | [Cruceros Medianoche Nochevieja](https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja) |
-| Italiano | [Crociera Light Festival](https://amsterdamboats.co/it/crociera-amsterdam-light-festival) | [Crociere Mezzanotte Capodanno](https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre) |
+| Francais | [Croisiere Light Festival](https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere) | [Croisieres Minuit 31 Decembre](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) |
+| Espanol | [Crucero Light Festival](https://amsterdamboats.co/es/amsterdam-light-festival-crucero) | [Cruceros Medianoche Nochevieja](https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja) |
+| Italiano | [Crociera Light Festival](https://amsterdamboats.co/it/amsterdam-light-festival-crociera) | [Crociere Mezzanotte Capodanno](https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre) |
 
 ## Dataset Files
 
