@@ -48,3 +48,10 @@ Some of the links on Amsterdam Boats are from our partners. We might earn a comm
 - [Christmas Eve & Christmas Day Dinner Canal Cruises](https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam)
 - [New Year's Eve Dinner & Midnight Canal Cruises (31 Dec)](https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam)
 - [Same-Day & Last-Minute Canal Cruises Tonight](https://amsterdamboats.co/same-day-last-minute-canal-cruise-amsterdam)
+
+## December 21, 2026 Update: Edition 15 GPS Route & 17-Pier Map Pack
+
+- **Live downloadable GPS files (CC BY 4.0, EN/NL/DE/FR/ES/IT):** [GPX](https://amsterdamboats.co/light-festival/route.gpx) | [KML](https://amsterdamboats.co/light-festival/route.kml) | [GeoJSON](https://amsterdamboats.co/light-festival/route.geojson)
+- **Interactive OpenStreetMap (uMap, 17 piers):** [English](https://umap.openstreetmap.fr/en/map/amsterdam-light-festival-2026-2027-17-boat-boardin_1500361) | [Dutch](https://umap.openstreetmap.fr/en/map/amsterdam-light-festival-2026-2027-17-opstapplaats_1500392) | [German](https://umap.openstreetmap.fr/en/map/amsterdam-light-festival-2026-2027-17-boots-anlege_1500394)
+- **Komoot Public Walking & Pier Loops:** [English](https://www.komoot.com/tour/3432331074) | [German](https://www.komoot.com/tour/3432355577) | [Dutch](https://www.komoot.com/tour/3432390061) | [French](https://www.komoot.com/tour/3432401241) | [Spanish](https://www.komoot.com/tour/3432403775)
+- **Live Route Map & Heated Boat Seats Tonight:** https://amsterdamboats.co/light-festival/route | https://amsterdamboats.co/light-festival/tonight
