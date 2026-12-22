@@ -116,27 +116,7 @@
       "from_eur_pp": 80
     }
   ],
-  "nye_midnight_shared": [
-    {
-      "operator": "Voyage Amsterdam",
-      "window": "23:00-01:00",
-      "from_eur": 39.95,
-      "includes": "Dutch snacks",
-      "reviews": 1527
-    },
-    {
-      "operator": "Voyage Amsterdam Candle Light",
-      "window": "23:00-01:00",
-      "from_eur": 54.95,
-      "drinks_eur": 64.95
-    },
-    {
-      "operator": "Rederij Aemstelland",
-      "window": "23:00-01:00",
-      "from_eur": 54.95,
-      "drinks_eur": 64.95
-    }
-  ],
+  "nye_midnight_shared": [],
   "eu_operator_guides_wave2": {
     "de": [
       "https://amsterdamboats.co/de/voyage-amsterdam-light-festival-silvester-tickets",
@@ -178,5 +158,19 @@
       "https://amsterdamboats.co/it/flagship-vs-kinboat-light-festival-amsterdam-confronto",
       "https://amsterdamboats.co/it/blue-boat-vs-stromma-crociera-amsterdam-confronto"
     ]
-  }
+  },
+  "nye_midnight_shared_note": "The shared 23:00-01:00 boat sold out on 22 December 2026.",
+  "nye_evening_shared": [
+    {
+      "operator": "Voyage Amsterdam",
+      "departures": [
+        "17:00",
+        "20:00"
+      ],
+      "minutes": 120,
+      "from_eur": 39.95,
+      "includes": "Dutch snacks",
+      "read": "2026-12-22"
+    }
+  ]
 }

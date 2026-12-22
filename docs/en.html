@@ -1,350 +1,91 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Amsterdam Light Festival, Christmas & NYE Canal Cruise Price & Pier Guide (2026-2027)</title>
-<style>
-  @page { size: A4; margin: 14mm 15mm 16mm 15mm; }
-  * { box-sizing: border-box; }
-  body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-    color: #15254D;
-    background: #FFFFFF;
-    margin: 0;
-    padding: 0;
-    font-size: 10pt;
-    line-height: 1.45;
-  }
-  .header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid #1C3A8A;
-    padding-bottom: 10px;
-    margin-bottom: 14px;
-  }
-  .logo svg { height: 34px; width: auto; display: block; }
-  .badge {
-    background: #EDF4FF;
-    color: #1C3A8A;
-    border: 1px solid #C8DCFA;
-    border-radius: 999px;
-    padding: 4px 10px;
-    font-size: 8pt;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-  }
-  .eyebrow {
-    font-size: 8pt;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    color: #2E7BFF;
-    text-transform: uppercase;
-    margin: 0 0 4px 0;
-  }
-  h1 {
-    font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
-    font-size: 19pt;
-    line-height: 1.15;
-    color: #1C3A8A;
-    margin: 0 0 6px 0;
-  }
-  .subtitle {
-    color: #42527A;
-    font-size: 10pt;
-    margin: 0 0 14px 0;
-  }
-  .kpis {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
-    margin-bottom: 16px;
-  }
-  .kpi {
-    background: #F3F4F6;
-    border: 1px solid #D8E4F8;
-    border-radius: 8px;
-    padding: 8px 10px;
-  }
-  .kpi-val {
-    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
-    font-size: 12pt;
-    font-weight: 700;
-    color: #1C3A8A;
-  }
-  .kpi-lbl {
-    font-size: 7.5pt;
-    color: #4E5E82;
-    margin-top: 2px;
-  }
-  h2 {
-    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
-    font-size: 12.5pt;
-    color: #1C3A8A;
-    margin: 14px 0 4px 0;
-    padding-bottom: 3px;
-    border-bottom: 1px solid #D8E4F8;
-  }
-  p.lead {
-    font-size: 9pt;
-    color: #33436B;
-    margin: 0 0 8px 0;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 8.5pt;
-    margin-bottom: 10px;
-  }
-  th {
-    background: #1C3A8A;
-    color: #FFFFFF;
-    text-align: left;
-    padding: 6px 7px;
-    font-weight: 600;
-    font-size: 8pt;
-  }
-  td {
-    padding: 5.5px 7px;
-    border-bottom: 1px solid #E3ECFA;
-    vertical-align: top;
-  }
-  tr:nth-child(even) td { background: #F8FAFE; }
-  .sub { color: #58698F; font-size: 7.5pt; }
-  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
-  .price { font-weight: 700; color: #1A5FE0; }
-  .pill {
-    display: inline-block;
-    padding: 2px 6px;
-    border-radius: 999px;
-    font-size: 7.2pt;
-    font-weight: 600;
-    white-space: nowrap;
-  }
-  .pill-blue { background: #E6F0FF; color: #1A5FE0; }
-  .pill-navy { background: #1C3A8A; color: #FFFFFF; }
-  .pill-gray { background: #EEF1F6; color: #42527A; }
-  .cta-box {
-    background: #F3F4F6;
-    border: 1.5px solid #2E7BFF;
-    border-radius: 10px;
-    padding: 12px 14px;
-    margin-top: 12px;
-    page-break-inside: avoid;
-  }
-  .cta-box h3 {
-    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
-    font-size: 11.5pt;
-    color: #1C3A8A;
-    margin: 0 0 8px 0;
-  }
-  .cta-box ul { margin: 0; padding-left: 16px; }
-  .cta-box li { margin-bottom: 5px; font-size: 8.8pt; }
-  .cta-box a { color: #1A5FE0; text-decoration: none; }
-  .url { font-family: 'IBM Plex Mono', monospace; font-size: 7.5pt; color: #4E5E82; }
-  .disclosure {
-    font-size: 7.8pt;
-    color: #58698F;
-    margin-top: 10px;
-  }
-  .footer {
-    margin-top: 10px;
-    padding-top: 6px;
-    border-top: 1px solid #D8E4F8;
-    font-size: 7.5pt;
-    color: #58698F;
-    display: flex;
-    justify-content: space-between;
-  }
-  .page-break { page-break-before: always; }
-</style>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-      body { max-width: 920px; margin: 28px auto; padding: 0 18px 40px 18px; }
-      .lang-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 8.5pt; }
-      .lang-nav a { color: #1C3A8A; text-decoration: none; padding: 4px 9px; border-radius: 999px; border: 1px solid #D8E4F8; background: #F3F4F6; font-weight: 600; }
-      .lang-nav a.active { background: #1C3A8A; color: #FFFFFF; border-color: #1C3A8A; }
-    </style>
-    </head>
-<body><nav class="lang-nav"><a href="en.html" class="active">English</a><a href="de.html" class="">Deutsch</a><a href="nl.html" class="">Nederlands</a><a href="fr.html" class="">Francais</a><a href="es.html" class="">Espanol</a><a href="it.html" class="">Italiano</a><a href="https://zenodo.org/records/25141721" target="_blank" rel="noopener">Zenodo PDF + DOI</a></nav>
-  <div class="header">
-    <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" width="384" height="80" viewBox="0 0 384 80" role="img" aria-label="Amsterdam Boats">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Amsterdam Light Festival, Christmas and New Year's Eve: canal cruise prices and piers</title><style>
+@page { size: A4; margin: 12mm 15mm 10mm; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 1pt; color: #14213d; font: 9.4pt/1.45 Inter, "Helvetica Neue", Arial, sans-serif; -webkit-print-color-adjust: exact; }
+header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 9pt; border-bottom: 1pt solid #dfe3ea; }
+.brand { display: flex; align-items: center; gap: 7pt; font-size: 12pt; font-weight: 600; }
+.brand svg { width: 20pt; height: 20pt; }
+header a { color: #14213d; text-decoration: none; }
+.kicker { margin: 13pt 0 3pt; color: #55607a; }
+h1 { margin: 0; font-size: 18.5pt; line-height: 1.2; font-weight: 650; letter-spacing: -0.01em; text-wrap: balance; }
+.sub { margin: 6pt 0 0; font-size: 10.6pt; color: #38435c; }
+.read { margin: 5pt 0 0; color: #55607a; font-size: 8.6pt; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7pt; margin: 12pt 0 0; }
+.stats div { border: 0.8pt solid #dfe3ea; border-radius: 8pt; padding: 8pt 9pt; }
+.stats b { display: block; font-size: 11.4pt; line-height: 1.2; font-weight: 650; }
+.stats span { display: block; margin-top: 3pt; color: #55607a; font-size: 8.2pt; line-height: 1.35; }
+h2 { margin: 15pt 0 4pt; font-size: 13pt; font-weight: 650; break-after: avoid; }
+p { margin: 0 0 7pt; }
+.box { border: 0.8pt solid #dfe3ea; border-radius: 8pt; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-weight: 600; font-size: 8.4pt; color: #55607a; padding: 5pt 8pt; background: #f5f6f8; }
+td { padding: 5pt 8pt; border-top: 0.8pt solid #e9ecf1; vertical-align: top; }
+tr { break-inside: avoid; }
+td b { display: block; font-weight: 600; }
+td small { color: #55607a; font-size: 8.3pt; }
+.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.r { text-align: right; }
+.gone td { color: #7b8498; } .gone td small { color: #7b8498; }
+.note { margin: 5pt 0 0; color: #55607a; font-size: 8.3pt; }
+.page { break-before: page; margin-top: 0; }
+.compact td { padding: 2.6pt 8pt; line-height: 1.3; }
+.compact td b { display: inline; } .compact td small { display: block; }
+.links { border: 0.8pt solid #dfe3ea; border-radius: 8pt; padding: 10pt 12pt 6pt; margin-top: 10pt; break-inside: avoid; }
+.links h2 { margin: 0 0 6pt; }
+.links div { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14pt; }
+.links a { display: block; color: #14213d; text-decoration: none; padding: 0 0 6pt; }
+.links a b { font-weight: 600; } .links a span { display: block; color: #1a5fe0; font-size: 7pt; overflow-wrap: anywhere; }
+footer { margin-top: 12pt; color: #55607a; font-size: 8.3pt; } footer p { margin: 0 0 2pt; }
+</style><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Which boats sail, where they leave from and what they cost, with the New Year's Eve boats that still have seats."><link rel="alternate" hreflang="en" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/en.html"><link rel="alternate" hreflang="de" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/de.html"><link rel="alternate" hreflang="nl" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/nl.html"><link rel="alternate" hreflang="fr" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/fr.html"><link rel="alternate" hreflang="es" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/es.html"><link rel="alternate" hreflang="it" href="https://founden-bot.github.io/amsterdam-light-festival-cruises-2026-2027/it.html"><style>
+@media screen { body { max-width: 780px; margin: 0 auto; padding: 24px 16px 40px; font-size: 16px; }
+  .kicker, .read, .note, footer, th, td small, .stats span, .links a span { font-size: 13.5px; } .sub { font-size: 18px; }
+  h1 { font-size: 30px; } h2 { font-size: 21px; } .stats b { font-size: 18px; } .page { margin-top: 28px; }
+  .box { overflow-x: auto; } .compact td { padding: 8px; } }
+@media screen and (max-width: 640px) { .stats { grid-template-columns: 1fr 1fr; } .links div { grid-template-columns: 1fr; } h1 { font-size: 25px; } td, th { padding-left: 8px; padding-right: 8px; } }
+</style></head><body>
+<header><span class="brand"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Amsterdam Boats">
   <defs>
     <!-- Tile gradient in lockstep with the Canal Water tokens: navy primaryColor #1C3A8A -> azure-deep #1A5FE0. SVG cannot read CSS vars, so keep these literal and matched to site-config. -->
-    <linearGradient id="ab-water" x1="30" y1="16" x2="30" y2="64" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ab-water" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#1C3A8A"/>
       <stop offset="1" stop-color="#1A5FE0"/>
     </linearGradient>
   </defs>
-  <rect x="6" y="16" width="48" height="48" rx="12" fill="url(#ab-water)"/>
-  <g transform="translate(6,16) scale(0.75)">
-    <path d="M31 13.5 L31 36 L45.5 36 Z" fill="#ffffff"/>
-    <path d="M17 39.5 H47 L42.4 48.6 Q32 51.4 21.6 48.6 Z" fill="#ffffff"/>
-  </g>
-  <text x="70" y="51" font-family="'Bricolage Grotesque', 'Trebuchet MS', system-ui, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.8" fill="#1C3A8A">Amsterdam Boats</text>
-</svg></div>
-    <div class="badge">amsterdamboats.co</div>
-  </div>
-  <p class="eyebrow">EDITION 15 WINTER DATA GUIDE (2026 TO 2027)</p>
-  <h1>Amsterdam Light Festival, Christmas & NYE Canal Cruise Price & Pier Guide (2026-2027)</h1>
-  <p class="subtitle">Live verified departure piers, heated vs. open salon boats, Christmas sailings, and all 6 New Year's Eve midnight cruises in Amsterdam.</p>
-  <div class="kpis"><div class="kpi"><div class="kpi-val">26 Nov to 17 Jan</div><div class="kpi-lbl">Light Festival dates (17:00 to 22:00)</div></div><div class="kpi"><div class="kpi-val">20 artworks</div><div class="kpi-lbl">Official Edition 15 canal route</div></div><div class="kpi"><div class="kpi-val">EUR 39.95 to 730</div><div class="kpi-lbl">Verified NYE midnight options</div></div><div class="kpi"><div class="kpi-val">18+ cruises</div><div class="kpi-lbl">Heated & open winter boats compared</div></div></div>
-
-  <h2>1. Every Cruise on the Water at Midnight on New Year's Eve (31 Dec 2026)</h2>
-  <p class="lead">Light Festival artworks switch off early at 21:00 on 31 December and Amsterdam Centraal closes from 20:00 to 01:00. Consumer fireworks are banned nationwide from August 2026; the city hosts official Electric Fireworks at Museumplein (23:55 to 00:15). Only the cruises below leave before midnight and stay on the water past 00:00:</p>
-  <table>
-    <thead><tr><th>Operator & Cruise</th><th>Sailing Window</th><th>Type</th><th>Verified Price</th><th>Duration</th></tr></thead>
-    <tbody>
-        <tr>
-          <td><strong>Voyage Amsterdam</strong><br><span class="sub">2-hour small-group canal cruise with snacks</span></td>
-          <td class="mono">23:00 to 01:00</td>
-          <td><span class="pill pill-blue">Shared</span></td>
-          <td class="mono price">EUR 39.95<br><span class="sub"></span></td>
-          <td class="mono">120 min</td>
-        </tr>
-        <tr>
-          <td><strong>Voyage Amsterdam</strong><br><span class="sub">Candle Light Cruise</span></td>
-          <td class="mono">23:00 to 01:00</td>
-          <td><span class="pill pill-blue">Shared</span></td>
-          <td class="mono price">EUR 54.95 (64.95 drinks)<br><span class="sub">(5 seats left)</span></td>
-          <td class="mono">120 min</td>
-        </tr>
-        <tr>
-          <td><strong>Voyage Amsterdam</strong><br><span class="sub">2-hour cruise with drinks and Dutch snacks</span></td>
-          <td class="mono">23:00 to 01:00</td>
-          <td><span class="pill pill-blue">Shared</span></td>
-          <td class="mono price">EUR 54.95 (64.95 drinks)<br><span class="sub">(5 seats left)</span></td>
-          <td class="mono">120 min</td>
-        </tr>
-        <tr>
-          <td><strong>Voyage Amsterdam</strong><br><span class="sub">2-hour luxury evening cruise with Dutch snacks and bar</span></td>
-          <td class="mono">23:00 to 01:00</td>
-          <td><span class="pill pill-blue">Shared</span></td>
-          <td class="mono price">EUR 54.95<br><span class="sub">(5 seats left)</span></td>
-          <td class="mono">120 min</td>
-        </tr>
-        <tr>
-          <td><strong>Rederij Aemstelland</strong><br><span class="sub">2-hour luxury canal cruise with Dutch snacks</span></td>
-          <td class="mono">23:00 to 01:00</td>
-          <td><span class="pill pill-blue">Shared</span></td>
-          <td class="mono price">EUR 54.95 (64.95 drinks)<br><span class="sub">(5 seats left)</span></td>
-          <td class="mono">120 min</td>
-        </tr>
-        <tr>
-          <td><strong>Boat Boys</strong><br><span class="sub">Private saloon boat (up to 12 guests)</span></td>
-          <td class="mono">22:00 to 00:30</td>
-          <td><span class="pill pill-navy">Private</span></td>
-          <td class="mono price">EUR 730.00<br><span class="sub"></span></td>
-          <td class="mono">150 min</td>
-        </tr></tbody>
-  </table>
-
-  <h2>2. Open vs. Heated Canal Boats on the Light Festival Route</h2>
-  <p class="lead">Evening temperatures on the Amsterdam canals average 2 to 6 C in December and January. Closed, heated saloon boats keep glass condensation low and include warm drinks or bar service; open boats give unobstructed photography angles with blankets and ponchos.</p>
-  <table>
-    <thead><tr><th>Operator & Cruise</th><th>Boat Type</th><th>Duration</th><th>Boarding Area</th><th>Adult Fare</th></tr></thead>
-    <tbody>
-        <tr>
-          <td><strong>Amsterdam Canal Cruises (Stromma)</strong><br><span class="sub">Light Festival Canal Cruise</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">75 min</td>
-          <td>Damrak pier 4 or Middenkom, by Central Station</td>
-          <td class="mono price">EUR 22.75</td>
-        </tr>
-        <tr>
-          <td><strong>Amsterdam Canal Cruises (Stromma)</strong><br><span class="sub">Light Festival Open Boat Tour</span></td>
-          <td><span class="pill pill-gray">Open boat</span></td>
-          <td class="mono">75 min</td>
-          <td>Damrak pier 6, by Central Station</td>
-          <td class="mono price">EUR 22.75</td>
-        </tr>
-        <tr>
-          <td><strong>Blue Boat Company</strong><br><span class="sub">Light Festival cruise</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">90 min</td>
-          <td>Stadhouderskade 550, opposite the Heineken Experience</td>
-          <td class="mono price">EUR 25.00</td>
-        </tr>
-        <tr>
-          <td><strong>Blue Boat Company</strong><br><span class="sub">Light Festival open boat cruise</span></td>
-          <td><span class="pill pill-gray">Open boat</span></td>
-          <td class="mono">90 min</td>
-          <td>Stadhouderskade 501, opposite the Hard Rock Cafe</td>
-          <td class="mono price">EUR 26.50</td>
-        </tr>
-        <tr>
-          <td><strong>LOVERS Canal Cruises</strong><br><span class="sub">Light Festival Boat Tour</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 25, by Central Station</td>
-          <td class="mono price">EUR 22.50</td>
-        </tr>
-        <tr>
-          <td><strong>LOVERS Canal Cruises</strong><br><span class="sub">Light Festival Boat Tour with unlimited drinks</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 25, by Central Station</td>
-          <td class="mono price">EUR 32.50</td>
-        </tr>
-        <tr>
-          <td><strong>Flagship Amsterdam</strong><br><span class="sub">Light Festival cruise on a salon boat</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 33A or Oosterdokskade 8, by Central Station</td>
-          <td class="mono price">EUR 27.28</td>
-        </tr>
-        <tr>
-          <td><strong>Flagship Amsterdam</strong><br><span class="sub">Light Festival cruise on a semi-covered sloop</span></td>
-          <td><span class="pill pill-gray">Open boat</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 33A or Oosterdokskade 8, by Central Station</td>
-          <td class="mono price">EUR 27.28</td>
-        </tr>
-        <tr>
-          <td><strong>Amsterdam Circle Line</strong><br><span class="sub">Light Festival Canal Cruise</span></td>
-          <td><span class="pill pill-blue">Heated saloon</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 33A, by Central Station</td>
-          <td class="mono price">EUR 24.95</td>
-        </tr>
-        <tr>
-          <td><strong>Amsterdam Circle Line</strong><br><span class="sub">Light Festival Open Boat</span></td>
-          <td><span class="pill pill-gray">Open boat</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 33A, by Central Station</td>
-          <td class="mono price">EUR 26.00</td>
-        </tr>
-        <tr>
-          <td><strong>Starboard Boats Amsterdam</strong><br><span class="sub">Shared Light Festival Cruise</span></td>
-          <td><span class="pill pill-gray">Covered</span></td>
-          <td class="mono">75 min</td>
-          <td>Amstel 178 or Oudezijds Voorburgwal 230</td>
-          <td class="mono price">EUR 24.00</td>
-        </tr>
-        <tr>
-          <td><strong>KINboat</strong><br><span class="sub">Light Festival Cruise</span></td>
-          <td><span class="pill pill-gray">Covered</span></td>
-          <td class="mono">75 min</td>
-          <td>Prins Hendrikkade 33A, opposite Central Station</td>
-          <td class="mono price">EUR 24.64</td>
-        </tr></tbody>
-  </table>
-
-  <h2>3. Departure Piers & Christmas Week Highlights (24 to 26 Dec)</h2>
-  <p class="lead">Major boarding clusters sit at Central Station / Damrak, Anne Frank House (Prinsengracht), Rijksmuseum (Stadhouderskade), and Leidseplein. Dedicated Christmas cruises include Captain Jack Christmas Cruise (EUR 40.05, heated closed boat, 24 to 26 Dec) and Pancake Boat Christmas Cruise (EUR 39.40, 25 to 26 Dec).</p>
-
-  <div class="cta-box">
-    <h3>Check Live Tonight Departures, Piers & Remaining Seats</h3>
-    <ul><li><a href="https://amsterdamboats.co/light-festival"><strong>Live Amsterdam Light Festival Cruise Comparison</strong></a><br><span class="url">https://amsterdamboats.co/light-festival</span></li><li><a href="https://amsterdamboats.co/light-festival/tonight"><strong>Tonight's Live Departures & Heated Seats</strong></a><br><span class="url">https://amsterdamboats.co/light-festival/tonight</span></li><li><a href="https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve"><strong>All 6 New Year's Eve Midnight Cruises (31 Dec)</strong></a><br><span class="url">https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve</span></li><li><a href="https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day"><strong>Christmas Day & Christmas Eve Cruises</strong></a><br><span class="url">https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day</span></li><li><a href="https://amsterdamboats.co/heated-canal-cruises"><strong>Heated Canal Cruises & Departure Pier Map</strong></a><br><span class="url">https://amsterdamboats.co/heated-canal-cruises</span></li></ul>
-  </div>
-
-  <p class="disclosure">Some of the links on Amsterdam Boats are from our partners. We might earn a commission if you click one.</p>
-  <div class="footer">
-    <span>Published by Amsterdam Boats (https://amsterdamboats.co) | Data verified December 2026 | CC BY 4.0</span>
-    <span>https://amsterdamboats.co</span>
-  </div>
-</body>
-</html>
+  <rect width="64" height="64" rx="14" fill="url(#ab-water)"/>
+  <!-- minimal sailboat: one sail + one hull, nothing else -->
+  <path d="M31 13.5 L31 36 L45.5 36 Z" fill="#ffffff"/>
+  <path d="M17 39.5 H47 L42.4 48.6 Q32 51.4 21.6 48.6 Z" fill="#ffffff"/>
+</svg>
+Amsterdam Boats</span><a href="https://amsterdamboats.co/?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026">amsterdamboats.co</a></header>
+<p class="kicker">Winter guide, December 2026</p><h1>Amsterdam Light Festival, Christmas and New Year's Eve: canal cruise prices and piers</h1><p class="sub">Which boats sail, where they leave from and what they cost, with the New Year's Eve boats that still have seats.</p><p class="read">Prices and sailings read on 22 December 2026 at 09:45, Amsterdam time. Seats change by the hour: the links on page 2 show today's.</p>
+<div class="stats"><div><b>26 Nov to 17 Jan</b><span>Light Festival, lit 16:30 to 23:00</span></div><div><b>From EUR 22.50</b><span>festival cruise, adult</span></div><div><b>EUR 39.95</b><span>31 December, 17:00 or 20:00, 2 hours with snacks</span></div><div><b>23:00 boat sold out</b><span>the shared midnight cruise of 31 December</span></div></div>
+<h2>New Year's Eve, 31 December 2026</h2><p>The shared boat that sails through midnight is sold out. Seats are left on the early evening cruises, and two boats are still out at midnight. The festival's lights go off at 21:00, Amsterdam Centraal is closed from 20:00 to 01:00, and the city's Electric Fireworks show runs at Museumplein from 23:55 to 00:15.</p>
+<div class="box"><table><thead><tr><th>Cruise</th><th>Sails</th><th>Duration</th><th class="r">Price</th></tr></thead><tbody>
+<tr><td><b>Eco Boats Amsterdam</b><small>NYE Cruise with Champagne and Open Bar</small></td><td><span class="n">13:00, 14:30, 16:00</span></td><td class="n">90 min</td><td class="r"><b class="n">EUR 49.30</b><small>per adult</small></td></tr>
+<tr><td><b>Stromma</b><small>Light Festival Canal Cruise</small></td><td><span class="n">16:30 - 19:45</span><br><small>every 15 minutes</small></td><td class="n">75 min</td><td class="r"><b class="n">EUR 22.75</b><small>per adult</small></td></tr>
+<tr><td><b>Voyage Amsterdam</b><small>2-hour small-group canal cruise with snacks</small></td><td><span class="n">17:00, 20:00</span></td><td class="n">120 min</td><td class="r"><b class="n">EUR 39.95</b><small>per adult</small></td></tr>
+<tr><td><b>Voyage Amsterdam</b><small>Candle Light Cruise</small></td><td><span class="n">17:00, 20:00</span></td><td class="n">120 min</td><td class="r"><b class="n">EUR 54.95</b><small>per adult</small></td></tr>
+<tr><td><b>Flagship Amsterdam</b><small>Cheese and Wine Cruise on a saloon boat</small></td><td><span class="n">21:00, 21:15</span></td><td class="n">60 min</td><td class="r"><b class="n">EUR 21.48</b><small>per adult</small></td></tr>
+<tr><td><b>CruiseWithUs</b><small>New Year's Eve Music Cruise</small></td><td><span class="n">21:00 - 01:30</span><br><small>On the water at midnight</small></td><td class="n">270 min</td><td class="r"><b class="n">EUR 157</b><small>per adult</small></td></tr>
+<tr><td><b>Boat Boys</b><small>Private boat with a welcome drink</small></td><td><span class="n">22:00 - 00:30</span><br><small>On the water at midnight</small></td><td class="n">150 min</td><td class="r"><b class="n">EUR 730</b><small>whole boat, up to 12</small></td></tr>
+<tr class="gone"><td><b>Voyage Amsterdam, Rederij Aemstelland</b><small>2-hour cruise, Singel 359</small></td><td><span class="n">23:00 - 01:00</span></td><td class="n">120 min</td><td class="r"><b class="n">Sold out</b></td></tr>
+</tbody></table></div><p class="note">Boat Boys advertises a New Year surcharge on its own rates: check the final total before paying.</p>
+<h2 class="page">Light Festival cruises: heated or open</h2><p>Evenings on the canals are usually 2 to 6 °C in December and January. A heated saloon boat keeps you warm behind glass; an open boat gives clear photos, with blankets on board. Prices are the operators' own for one adult.</p>
+<div class="box compact"><table><thead><tr><th>Cruise</th><th>Boat</th><th>Duration</th><th>Boards at</th><th class="r">Adult</th></tr></thead><tbody>
+<tr><td><b>LOVERS Canal Cruises</b><small>Light Festival Boat Tour</small></td><td>Heated</td><td class="n">75 min</td><td>Prins Hendrikkade 25</td><td class="r n"><b>EUR 22.50</b></td></tr>
+<tr><td><b>Stromma</b><small>Light Festival Canal Cruise</small></td><td>Heated</td><td class="n">75 min</td><td>Damrak 4 / Middenkom</td><td class="r n"><b>EUR 22.75</b></td></tr>
+<tr><td><b>Stromma</b><small>Light Festival Open Boat Tour</small></td><td>Open</td><td class="n">75 min</td><td>Damrak 6</td><td class="r n"><b>EUR 22.75</b></td></tr>
+<tr><td><b>Starboard Boats Amsterdam</b><small>Shared Light Festival Cruise</small></td><td>Covered</td><td class="n">75 min</td><td>Amstel 178 / Oudezijds Voorburgwal 230</td><td class="r n"><b>EUR 24</b></td></tr>
+<tr><td><b>KINboat</b><small>Light Festival Cruise</small></td><td>Covered</td><td class="n">75 min</td><td>Prins Hendrikkade 33A</td><td class="r n"><b>EUR 24.64</b></td></tr>
+<tr><td><b>Amsterdam Circle Line</b><small>Light Festival Canal Cruise</small></td><td>Heated</td><td class="n">75 min</td><td>Stationsplein 36</td><td class="r n"><b>EUR 24.95</b></td></tr>
+<tr><td><b>Blue Boat Company</b><small>Light Festival cruise</small></td><td>Heated</td><td class="n">90 min</td><td>Stadhouderskade 550</td><td class="r n"><b>EUR 25</b></td></tr>
+<tr><td><b>Amsterdam Circle Line</b><small>Light Festival Open Boat</small></td><td>Open</td><td class="n">75 min</td><td>Prins Hendrikkade 33A</td><td class="r n"><b>EUR 26</b></td></tr>
+<tr><td><b>Blue Boat Company</b><small>Light Festival open boat cruise</small></td><td>Open</td><td class="n">90 min</td><td>Stadhouderskade 501</td><td class="r n"><b>EUR 26.50</b></td></tr>
+<tr><td><b>Flagship Amsterdam</b><small>Light Festival cruise on a salon boat</small></td><td>Heated</td><td class="n">75 min</td><td>Prins Hendrikkade 33A / Oosterdokskade 8</td><td class="r n"><b>EUR 27.28</b></td></tr>
+<tr><td><b>Flagship Amsterdam</b><small>Light Festival cruise on a semi-covered sloop</small></td><td>Open</td><td class="n">75 min</td><td>Prins Hendrikkade 33A / Oosterdokskade 8</td><td class="r n"><b>EUR 27.28</b></td></tr>
+<tr><td><b>LOVERS Canal Cruises</b><small>Light Festival Boat Tour with unlimited drinks</small></td><td>Heated</td><td class="n">75 min</td><td>Prins Hendrikkade 25</td><td class="r n"><b>EUR 32.50</b></td></tr>
+</tbody></table></div>
+<h2>Christmas, 24 to 26 December</h2><p>Light Festival cruises sail on all three evenings. Two cruises are made for the holiday: Captain Jack's Christmas Cruise with Dutch treats on a heated boat (EUR 40.05 to 45.05, less at 11:00) and the Pancake Boat's Christmas cruise from NDSM wharf (EUR 39.40, 25 and 26 December).</p>
+<div class="links"><h2>Today's departures, seats and piers</h2><div><a href="https://amsterdamboats.co/light-festival?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026"><b>Light Festival cruises compared</b><span>amsterdamboats.co/light-festival</span></a><a href="https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026"><b>Light Festival cruises with seats tonight</b><span>amsterdamboats.co/light-festival/tonight</span></a><a href="https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026"><b>Every cruise on New Year's Eve</b><span>amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve</span></a><a href="https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026"><b>Every cruise on Christmas Day</b><span>amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day</span></a><a href="https://amsterdamboats.co/heated-canal-cruises?utm_source=github&utm_medium=referral&utm_campaign=winter-guide-2026"><b>Heated canal cruises</b><span>amsterdamboats.co/heated-canal-cruises</span></a></div></div>
+<footer><p>Some of the links on Amsterdam Boats are from our partners. We might earn a commission if you click one.</p><p>Published by Amsterdam Boats. Free to share and print (CC BY 4.0).</p></footer>
+</body></html>

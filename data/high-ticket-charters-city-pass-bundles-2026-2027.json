@@ -15,11 +15,6 @@
       "boat_amsterdam_saloon_12pax": "375-570",
       "boat_boys_nye_midnight_2200_0030_12pax": 730
     },
-    "nye_midnight_shared_eur": {
-      "voyage_2300_0100": 39.95,
-      "candle_light_snacks": 54.95,
-      "candle_light_drinks": 64.95
-    },
     "i_amsterdam_city_card_eur": {
       "24h": 67,
       "48h": 94,
@@ -32,7 +27,13 @@
       "rijksmuseum": 38.5,
       "van_gogh": 39.5,
       "this_is_holland": 36
-    }
+    },
+    "nye_evening_shared_1700_2000_eur": {
+      "voyage_2h_snacks": 39.95,
+      "candle_light_snacks": 54.95,
+      "candle_light_drinks": 64.95
+    },
+    "nye_midnight_shared_note": "The shared 23:00-01:00 boat sold out on 22 December 2026."
   },
   "pages": [
     "https://amsterdamboats.co/de/privatboot-mieten-weihnachten-silvester-amsterdam",

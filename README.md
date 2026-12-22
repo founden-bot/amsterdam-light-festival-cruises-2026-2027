@@ -5,7 +5,7 @@ Open winter canal-cruise dataset and multilingual PDF reference guides (English,
 ## Edition 15 & Winter 2026-2027 Key Facts
 
 - **Amsterdam Light Festival Edition 15:** 26 November 2026 to 17 January 2027 (lights on 17:00 to 22:00 daily; early 21:00 switch-off on 31 December 2026).
-- **New Year's Eve (31 Dec 2026) Midnight Cruises:** Only 6 verified canal cruises stay on the water past 00:00 (from EUR 39.95 shared to EUR 730 private saloon boat). Note that Amsterdam Centraal closes from 20:00 to 01:00 and consumer fireworks are banned nationwide; the city hosts Electric Fireworks at Museumplein (23:55 to 00:15).
+- **New Year's Eve (31 Dec 2026) Midnight Cruises:** The shared 23:00 to 01:00 boat (Voyage Amsterdam, Rederij Aemstelland) sold out on 22 December. On sale that day: the same 2-hour cruise with snacks at 17:00 and 20:00 (EUR 39.95). On the water at midnight: Boat Boys' private heated saloon (22:00 to 00:30, EUR 730 for up to 12 guests) and CruiseWithUs' music cruise (21:00 to 01:30, EUR 157). Note that Amsterdam Centraal closes from 20:00 to 01:00 and consumer fireworks are banned nationwide; the city hosts Electric Fireworks at Museumplein (23:55 to 00:15).
 - **Boat Types Compared:** Heated closed saloon boats (2 to 6 C evening canal temperatures, condensation-free glass, warm drinks) vs. open electric sloops (unobstructed photography with blankets).
 - **Christmas Cruises (24 to 26 Dec 2026):** Heated Christmas canal sailings from EUR 39.40 to EUR 40.05.
 
@@ -13,7 +13,7 @@ Open winter canal-cruise dataset and multilingual PDF reference guides (English,
 
 | Language | Light Festival Cruises | New Year's Eve Midnight Cruises (31 Dec) |
 |---|---|---|
-| English | [Live Light Festival Cruises](https://amsterdamboats.co/light-festival) / [Tonight](https://amsterdamboats.co/light-festival/tonight) | [All 6 NYE Midnight Cruises](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) |
+| English | [Live Light Festival Cruises](https://amsterdamboats.co/light-festival) / [Tonight](https://amsterdamboats.co/light-festival/tonight) | [Every cruise on New Year's Eve](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) |
 | Deutsch | [Light Festival Grachtenfahrt](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt) | [Silvester Mitternachtsfahrten](https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester) |
 | Nederlands | [Light Festival Rondvaart](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart) | [Oudejaarsavond Middernachtvaarten](https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond) |
 | Francais | [Croisiere Light Festival](https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere) | [Croisieres Minuit 31 Decembre](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) |
@@ -23,7 +23,7 @@ Open winter canal-cruise dataset and multilingual PDF reference guides (English,
 ## Dataset Files
 
 - `data/amsterdam-light-festival-cruises-2026-2027.csv`: Verified Edition 15 Light Festival operators, adult fares, boat types (heated vs. open), durations, and boarding piers.
-- `data/amsterdam-nye-midnight-cruises-2026-12-31.csv`: Complete inventory of all 6 Amsterdam canal cruises sailing past midnight on 31 December 2026.
+- `data/amsterdam-nye-midnight-cruises-2026-12-31.csv`: The Amsterdam canal cruises still on sale that sail past midnight on 31 December 2026, as read on 22 December.
 - `data/amsterdam-winter-canal-cruises-2026-2027.json`: Combined structured JSON feed with multilingual booking URLs.
 
 ## Multilingual Printable PDF Guides (Releases)
